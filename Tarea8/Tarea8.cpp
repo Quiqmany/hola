@@ -8,7 +8,7 @@ static float producto_punto(const float* A, const float* B, int N)
 
     int i;
 
-    // Procesar 8 elementos simultaneamente
+
     for (i = 0; i + 7 < N; i += 8)
     {
         __m256 a = _mm256_loadu_ps(&A[i]);
