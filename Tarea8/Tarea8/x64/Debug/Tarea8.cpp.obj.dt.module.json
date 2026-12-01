@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Tarea8\\x64\\Debug\\Tarea8.obj",
+            "outputs": [
+                "Tarea8\\x64\\Debug\\Tarea8.cpp.obj.dt.module.json",
+                "Tarea8\\x64\\Debug\\Tarea8.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
